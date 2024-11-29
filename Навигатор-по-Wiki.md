@@ -1,4 +1,5 @@
 # Добро пожаловать в Wiki проекта "Найти утекший документ"
+![image](https://github.com/user-attachments/assets/0693ee90-ce7c-4fc9-97c1-bf1fc5cac505)
 
 ## Краткое описание проекта
 
